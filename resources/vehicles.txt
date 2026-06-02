@@ -1,0 +1,8 @@
+type,vehicleId,vehicleName,registrationNumber,booked,numberDays,isSuv
+car,C001,Toyota Camry,REG123,true,3,false
+car,C002,Honda Civic,REG789,true,5,false
+car,C003,Range Rover,REG111,true,2,true
+deliveryVan,V001,Ford Transit,REG456,true,5,false
+deliveryVan,V002,Mercedes Sprinter,REG222,true,3,false
+car,C004,Tesla Model 3,REG333,false,0,false
+deliveryVan,V003,Volkswagen Crafter,REG444,false,0,false
